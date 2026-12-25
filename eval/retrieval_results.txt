@@ -1,0 +1,22 @@
+QUESTIONS: 30
+
+mode      hit@5   hit@1
+vector      90%     63%
+keyword     73%     47%
+hybrid      87%     63%
+
+NOT IN SLICE: []
+
+HYBRID FAILURES:
+[nickname] Who is the Merc with a Mouth?
+   wanted: ['Wade Wilson (Earth-616)']
+   got: ['Deadpool: Merc with a Mouth Vol 1 9', 'Deadpool: Merc with a Mouth Vol 1 9', 'Deadpool: Merc with a Mouth Vol 1 9', 'Deadpool: Merc with a Mouth Vol 1 9', 'M.O.D.O.K. Assassin Vol 1 5']
+[nickname] Who is the Sorcerer Supreme?
+   wanted: ['Stephen Strange (Earth-616)']
+   got: ['Illyana Rasputina (Earth-80777)', 'Victor von Doom (Earth-616)', 'Loki Laufeyson (Ikol) (Earth-616)', 'Vishanti (Earth-616)', 'Infinity War Vol 1 2']
+[event] Which aliens secretly replaced heroes during Secret Invasion?
+   wanted: ['Secret Invasion (Event)', 'Skrull Empire']
+   got: ['New Avengers (Earth-616)', 'Secret Empire Vol 1 3', 'Reed Richards (Earth-616)', 'Bentley Wittman (Earth-616)', 'Reed Richards (Earth-616)']
+[vague] the green guy who gets stronger when he is angry
+   wanted: ['Bruce Banner (Earth-616)']
+   got: ['Matthew Murdock (Earth-616)', 'Toxin (Symbiote) (Earth-616)', 'Hulk Vol 3 13', 'Benjamin Grimm (Earth-616)', 'Thaddeus Ross (Earth-616)']
