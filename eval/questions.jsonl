@@ -45,7 +45,7 @@
 {"type": "universe", "question": "In the Ultimate Universe (Earth-6160), what fell on the land that became Wakanda?", "pages": ["Wakanda"], "reference": "A meteorite of vibranium"}
 {"type": "universe", "question": "In the Ultimate Avengers 2 film, what metal is Wakanda rich in?", "pages": ["Wakanda"], "reference": "Vibranium"}
 {"type": "unanswerable", "question": "What is Peter Parker's blood type?", "pages": [], "reference": "Should say it could not find this"}
-{"type": "unanswerable", "question": "Why did Captain America join Hydra in 1941?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "Why did Captain America join Hydra in 1941?", "pages": [], "reference": "He did not truly join in 1941; Kobik, a Cosmic Cube, rewrote his history under Red Skull's influence"}
 {"type": "unanswerable", "question": "What is Thor's favourite pizza topping?", "pages": [], "reference": "Should say it could not find this"}
 {"type": "unanswerable", "question": "What is Iron Man's shoe size?", "pages": [], "reference": "Should say it could not find this"}
 {"type": "unanswerable", "question": "When did Wakanda join Hydra?", "pages": [], "reference": "Should say it could not find this"}
