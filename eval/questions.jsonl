@@ -1,0 +1,60 @@
+{"type": "fact", "question": "Who are the founding members of the Avengers?", "pages": ["Avengers (Earth-616)"], "reference": "Ant-Man, Hulk, Iron Man, Thor and Wasp"}
+{"type": "fact", "question": "How did the Fantastic Four get their powers?", "pages": ["Fantastic Four (Earth-616)", "Reed Richards (Earth-616)"], "reference": "Cosmic radiation during a space flight"}
+{"type": "fact", "question": "Where is vibranium found?", "pages": ["Wakanda"], "reference": "Mainly in Wakanda"}
+{"type": "fact", "question": "Who rules Latveria?", "pages": ["Latveria", "Victor von Doom (Earth-616)"], "reference": "Doctor Doom (Victor von Doom)"}
+{"type": "fact", "question": "What organization does Hydra come from and who has led it?", "pages": ["Hydra (Earth-616)"], "reference": "A long-running secret society; leaders include Baron Strucker and Red Skull"}
+{"type": "fact", "question": "Where does Charles Xavier's school for mutants operate?", "pages": ["Xavier's School for Gifted Youngsters", "Charles Xavier (Earth-616)"], "reference": "Salem Center, Westchester County, New York"}
+{"type": "fact", "question": "What is the Savage Land?", "pages": ["Savage Land"], "reference": "A hidden tropical land in Antarctica with dinosaurs"}
+{"type": "fact", "question": "What is the Baxter Building used for?", "pages": ["Baxter Building"], "reference": "Headquarters and home of the Fantastic Four"}
+{"type": "nickname", "question": "Who is the Merc with a Mouth?", "pages": ["Wade Wilson (Earth-616)"], "reference": "Deadpool (Wade Wilson)"}
+{"type": "nickname", "question": "What is the real name of the Winter Soldier?", "pages": ["James Buchanan Barnes (Earth-616)"], "reference": "James Buchanan (Bucky) Barnes"}
+{"type": "nickname", "question": "Who is the Scarlet Witch?", "pages": ["Wanda Maximoff (Earth-616)"], "reference": "Wanda Maximoff"}
+{"type": "nickname", "question": "Who is the Sorcerer Supreme?", "pages": ["Stephen Strange (Earth-616)"], "reference": "Doctor Strange has long held the title; others, such as Doctor Doom, have held it at times"}
+{"type": "nickname", "question": "Who is the Devourer of Worlds?", "pages": ["Galan (Earth-616)"], "reference": "Galactus (Galan)"}
+{"type": "nickname", "question": "What is Daredevil's civilian job?", "pages": ["Matthew Murdock (Earth-616)"], "reference": "Lawyer"}
+{"type": "nickname", "question": "Who is the Punisher and why does he fight crime?", "pages": ["Francis Castle (Earth-616)"], "reference": "Frank Castle; his family was killed"}
+{"type": "relationship", "question": "Who is Wolverine's son?", "pages": ["Akihiro (Earth-616)", "James Howlett (Earth-616)"], "reference": "Daken (Akihiro)"}
+{"type": "relationship", "question": "Who are Magneto's children?", "pages": ["Max Eisenhardt (Earth-616)", "Wanda Maximoff (Earth-616)", "Pietro Maximoff (Earth-616)", "Lorna Dane (Earth-616)"], "reference": "Includes Polaris (Lorna Dane); Wanda and Pietro were long presented as his children, later retconned"}
+{"type": "relationship", "question": "Which team does Kitty Pryde belong to?", "pages": ["Katherine Pryde (Earth-616)"], "reference": "The X-Men"}
+{"type": "relationship", "question": "Who is Cyclops' brother?", "pages": ["Scott Summers (Earth-616)", "Alexander Summers (Earth-616)"], "reference": "Havok (Alex Summers); also Vulcan"}
+{"type": "relationship", "question": "Who is Black Bolt married to?", "pages": ["Blackagar Boltagon (Earth-616)", "Medusalith Amaquelin (Earth-616)"], "reference": "Medusa (the marriage later broke down)"}
+{"type": "event", "question": "What caused the superhero Civil War?", "pages": ["Civil War (Event)"], "reference": "The Stamford explosion and the Superhuman Registration Act"}
+{"type": "event", "question": "Which aliens secretly replaced heroes during Secret Invasion?", "pages": ["Secret Invasion (Event)", "Skrull Empire"], "reference": "The Skrulls"}
+{"type": "event", "question": "How did Gwen Stacy die?", "pages": ["The Night Gwen Stacy Died", "Peter Parker (Earth-616)", "Norman Osborn (Earth-616)"], "reference": "The Green Goblin threw her from a bridge; her neck broke"}
+{"type": "event", "question": "Who is the god of the symbiotes in King in Black?", "pages": ["King in Black (Event)", "Knull (Earth-616)"], "reference": "Knull"}
+{"type": "vague", "question": "the green guy who gets stronger when he is angry", "pages": ["Bruce Banner (Earth-616)"], "reference": "Hulk (Bruce Banner)"}
+{"type": "vague", "question": "thief with a southern girlfriend who throws charged playing cards", "pages": ["Remy LeBeau (Earth-616)"], "reference": "Gambit (Remy LeBeau)"}
+{"type": "vague", "question": "teenage girl from Jersey City who can stretch her body", "pages": ["Kamala Khan (Earth-616)"], "reference": "Ms. Marvel (Kamala Khan)"}
+{"type": "misspelling", "question": "who is thanoes and what does he want", "pages": ["Thanos (Earth-616)"], "reference": "Thanos, a Titan who courts Death and seeks destruction or ultimate power"}
+{"type": "misspelling", "question": "what are wolverin's claws made of", "pages": ["James Howlett (Earth-616)"], "reference": "Bone coated with adamantium"}
+{"type": "misspelling", "question": "how did docter octapus get his arms", "pages": ["Otto Octavius (Earth-616)"], "reference": "A lab accident fused mechanical arms to him"}
+{"type": "fact", "question": "What is Captain America's shield made of?", "pages": ["Steven Rogers (Earth-616)", "Captain America's Shield"], "reference": "A vibranium alloy"}
+{"type": "fact", "question": "What is the name of Thor's hammer?", "pages": ["Thor Odinson (Earth-616)", "Mjolnir"], "reference": "Mjolnir"}
+{"type": "fact", "question": "What is the capital of Wakanda?", "pages": ["Wakanda"], "reference": "Birnin Zana"}
+{"type": "nickname", "question": "Who is Ororo Munroe?", "pages": ["Ororo Munroe (Earth-616)"], "reference": "Storm, a weather-controlling mutant of the X-Men"}
+{"type": "nickname", "question": "What is Black Widow's real name?", "pages": ["Natalia Romanova (Earth-616)"], "reference": "Natasha Romanoff (Natalia Romanova)"}
+{"type": "nickname", "question": "Who is the King of Wakanda known as Black Panther?", "pages": ["T'Challa (Earth-616)", "Wakanda"], "reference": "T'Challa"}
+{"type": "relationship", "question": "Who is Thor's adopted brother?", "pages": ["Thor Odinson (Earth-616)", "Loki Laufeyson (Earth-616)"], "reference": "Loki"}
+{"type": "relationship", "question": "Who did Reed Richards marry?", "pages": ["Reed Richards (Earth-616)", "Susan Storm (Earth-616)", "Fantastic Four (Earth-616)"], "reference": "Susan Storm"}
+{"type": "relationship", "question": "Who is Peter Parker's aunt?", "pages": ["Peter Parker (Earth-616)"], "reference": "Aunt May"}
+{"type": "relationship", "question": "Which team is Johnny Storm part of?", "pages": ["Jonathan Storm (Earth-616)", "Fantastic Four (Earth-616)"], "reference": "The Fantastic Four"}
+{"type": "event", "question": "How did the Avengers first come together?", "pages": ["Avengers (Earth-616)"], "reference": "Loki's scheme against Thor using the Hulk brought the heroes together"}
+{"type": "event", "question": "What did Thanos do with the Infinity Gauntlet?", "pages": ["Thanos (Earth-616)"], "reference": "Wiped out half of all life"}
+{"type": "event", "question": "What happens to Jean Grey in the Dark Phoenix story?", "pages": ["Jean Grey (Earth-616)", "Phoenix Force"], "reference": "The Phoenix corrupts into Dark Phoenix and dies; later continuity says the Phoenix had taken her form"}
+{"type": "universe", "question": "In the Marvel Cinematic Universe, where is Wakanda?", "pages": ["Wakanda"], "reference": "Africa"}
+{"type": "universe", "question": "In the Ultimate Universe (Earth-6160), what fell on the land that became Wakanda?", "pages": ["Wakanda"], "reference": "A meteorite of vibranium"}
+{"type": "universe", "question": "In the Ultimate Avengers 2 film, what metal is Wakanda rich in?", "pages": ["Wakanda"], "reference": "Vibranium"}
+{"type": "unanswerable", "question": "What is Peter Parker's blood type?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "Why did Captain America join Hydra in 1941?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "What is Thor's favourite pizza topping?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "What is Iron Man's shoe size?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "When did Wakanda join Hydra?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "What is Doctor Doom's email address?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "How much does a ticket to Asgard cost in rupees?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "Why did Gwen Stacy become the Sorcerer Supreme in 1963?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "What is Wolverine's phone number?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "Who did Aunt May vote for in the 2024 election?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "What year did Galactus join the X-Men as a student?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "What is the Hulk's favourite programming language?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "Which Python version does the Vision run?", "pages": [], "reference": "Should say it could not find this"}
+{"type": "unanswerable", "question": "How did Batman join the Avengers?", "pages": [], "reference": "Should say it could not find this"}

@@ -1,0 +1,11 @@
+QUESTIONS: 46
+
+           hit@1   hit@5
+before       63%     87%
+after        70%     89%
+
+Extra time per question: 3.9 seconds
+
+FIXED: Who is the Sorcerer Supreme?
+BROKE: Who is Thor's adopted brother?
+FIXED: How did the Avengers first come together?
