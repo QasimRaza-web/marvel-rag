@@ -164,10 +164,15 @@ def answer(question):
     return reply, passages
 
 
-def show_sources(reply, passages):
+def cited_passages(reply, passages):
+    """The (number, passage) pairs that the answer actually cites."""
     cited = {int(n) for group in re.findall(r"\[([\d, ]+)\]", reply)
              for n in re.findall(r"\d+", group)}
-    used = [(n, p) for n, p in enumerate(passages, start=1) if n in cited]
+    return [(n, p) for n, p in enumerate(passages, start=1) if n in cited]
+
+
+def show_sources(reply, passages):
+    used = cited_passages(reply, passages)
     if used:
         print("\nSources:")
         for n, p in used:
