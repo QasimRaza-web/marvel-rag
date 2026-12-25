@@ -1,10 +1,9 @@
 ANSWERABLE QUESTIONS: 46
-search hit@1: 63%
-search hit@5: 87%
-right page among passages sent to the AI: 91%
+search hit@1: 41%
+search hit@5: 54%
+right page among passages sent to the AI: 93%
 
 RIGHT PAGE NEVER REACHED THE AI:
-- Who is the Merc with a Mouth?  (got: ['Deadpool: Merc with a Mouth Vol 1 9', 'Deadpool: Merc with a Mouth Vol 1 9', 'M.O.D.O.K. Assassin Vol 1 5', 'Venom War: Deadpool Vol 1 3', 'Deterrence Research Corporation (Earth-616)', 'Deadpool & Co. Omnibus Vol 1 1'])
-- Which aliens secretly replaced heroes during Secret Invasion?  (got: ['New Avengers (Earth-616)', 'Secret Empire Vol 1 3', 'Reed Richards (Earth-616)', 'Bentley Wittman (Earth-616)', 'Reed Richards (Earth-616)', 'Illuminati (Earth-616)'])
-- the green guy who gets stronger when he is angry  (got: ['Matthew Murdock (Earth-616)', 'Toxin (Symbiote) (Earth-616)', 'Hulk Vol 3 13', 'Benjamin Grimm (Earth-616)', 'Thaddeus Ross (Earth-616)', 'Little Thor Gets Mad'])
-- What is Black Widow's real name?  (got: ['Natalia Romanova (Earth-91119)', 'Natalia Romanova (Earth-17226)', 'Natalia Romanova (Earth-8110)', 'Yelena Belova (Earth-45525)', 'Lina Alekseeva (Earth-616)', 'Natalia Romanova (Earth-4321)'])
+- Who is the god of the symbiotes in King in Black?  (got: ['Edward Brock (Earth-616)', 'Edward Brock (Earth-616)', 'Edward Brock (Earth-616)', 'Carnage (Symbiote) (Earth-616)', 'Carnage (Symbiote) (Earth-616)', 'Carnage (Symbiote) (Earth-616)'])
+- the green guy who gets stronger when he is angry  (got: ['Brian Braddock (Earth-616)', 'Brian Braddock (Earth-616)', 'Brian Braddock (Earth-616)', 'Brian Braddock (Earth-616)', 'Elvin Haliday (Earth-616)', 'Kologoth Antares (Earth-616)'])
+- teenage girl from Jersey City who can stretch her body  (got: ['Jersey City', 'Jersey City', 'Jersey City', 'Reed Richards (Earth-616)', 'Reed Richards (Earth-616)', 'Reed Richards (Earth-616)'])

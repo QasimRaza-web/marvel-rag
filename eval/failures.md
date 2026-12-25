@@ -9,3 +9,4 @@
 | Sorcerer Supreme | Partly right | Likely an outdated passage |
 | Magneto's children | Partly right | Later story changes not reflected |
 | Who is Ororo Munroe | Partly right | Not yet checked |
+| Who is Howard the Duck? | Answered with the film version | Not yet checked |

@@ -1,0 +1,24 @@
+ANSWERABLE QUESTIONS: 46
+search hit@1: 26%
+search hit@5: 39%
+right page among passages sent to the AI: 61%
+
+RIGHT PAGE NEVER REACHED THE AI:
+- Where is vibranium found?  (got: ['Vibranium', 'Vibranium', 'Eternals (Homo immortalis)', 'Tosin Oduye (Earth-616)', 'Anti-Vibranium', "Tony Stark's New Element"])
+- Who is the Merc with a Mouth?  (got: ['Deadpool Vol 9 1', 'Deadpool: Merc with a Mouth Vol 1 8', 'Deadpool Team-Up Vol 2 899', 'Deadpool: Merc with a Mouth Vol 1 9', 'Deadpool: Merc with a Mouth Vol 1 3', 'Wade Wilson (Earth-51156)'])
+- What is the real name of the Winter Soldier?  (got: ['Soldier (Earth-616)', 'Winter Soldier (Tsum Tsum) (Earth-616)', 'James Buchanan Barnes (Earth-TRN788)', 'James Buchanan Barnes (Earth-12131)', 'Winter Soldier 13 (Earth-2099)', 'Character Index/S'])
+- Who is the Sorcerer Supreme?  (got: ['Supreme', 'Loki: Sorcerer Supreme', 'Sorcerer Supreme (Earth-10222)', 'Strange Vol 3 7', 'Francis Castle (Sorcerer Supreme) (Earth-TRN788)', 'Turin Sud-Ba (Earth-616)'])
+- Who is the Devourer of Worlds?  (got: ['Power Cosmic', 'Galan (Earth-14412)', 'Galactus the Devourer Vol 1 1', 'Galactook (Earth-95019)', 'Galan (Earth-712)', 'Galan (Earth-4023)'])
+- What is Daredevil's civilian job?  (got: ['Daredevil Vol 3 16', 'Daredevil Vol 4 1', "T'Challa (Earth-616)", 'Earth-2090', 'Character Index/J', "Marvel's Daredevil"])
+- Who is the Punisher and why does he fight crime?  (got: ['Punisher War Journal Vol 1 61', 'Punisher Vol 1 5', 'Punisher: Trial of the Punisher Vol 1 2', 'William Russo (Earth-616)', 'Punisher by Greg Rucka TPB Vol 1 1', 'Punisher Vol 2 1'])
+- Who is Wolverine's son?  (got: ['Earth-11021', 'Wolverine: Origins Vol 1 26', 'Wolverine: Origins TPB Vol 1 3: Swift & Terrible', 'Son of X', 'Dark Wolverine Vol 1 75', 'Wolverine: Origins Vol 1 27'])
+- Who are Magneto's children?  (got: ['Erik Magnus (Earth-58163)', 'Luz (Earth-616)', 'Erik Lehnsherr (Earth-92131)', 'Erik Lehnsherr (Earth-TRN219)', 'Vision and the Scarlet Witch Vol 1 4', 'Brotherhood of Evil Mutants (Earth-8610)'])
+- Which aliens secretly replaced heroes during Secret Invasion?  (got: ['Reed Richards (Earth-616)', "Hood's Gang (Earth-616)", 'Reed Richards (Earth-616)', 'Chronos (Earth-616)', 'Strategic Homeland Intervention, Enforcement and Logistics Division (Earth-616)', 'Secret Invasion by Brian Michael Bendis Omnibus Vol 1 1'])
+- the green guy who gets stronger when he is angry  (got: ['Elvin Haliday (Earth-616)', 'Ivan Guerrero (Earth-616)', 'X-Statix Vol 1 6', 'Bruce Banner (Earth-199999)', 'Guido Carosella (Earth-24111)', 'Marvel Tales Vol 2 157'])
+- teenage girl from Jersey City who can stretch her body  (got: ['Jersey City', 'Stretch (Earth-616)', 'Earth-17226', 'Jersey City', 'Ms. Marvel Vol 4 25', 'Kamala Khan (Earth-517)'])
+- who is thanoes and what does he want  (got: ['Uncanny X-Force Vol 2 6', 'Thanos: A God Up There Listening Vol 1 2', 'Age of X-Man: X-Tremists Vol 1 5', 'Thanos: A God Up There Listening Vol 1 3', 'Thane (Earth-12131)', 'Uncanny X-Force Vol 2 7'])
+- what are wolverin's claws made of  (got: ['Native (Earth-616)', 'John Howlett Jr. (Earth-4011)', "Boastful Loki's Scrap Hammer", 'Goblin Armor', 'Adamantium', 'Logana (Earth-89923)'])
+- how did docter octapus get his arms  (got: ['Spider-Man/Doctor Octopus: Year One TPB Vol 1 1', 'Earth-TRN979', 'Doctopus (Earth-616)', 'Otto Octavius (Mojoverse)', 'Lethal Foes of Spider-Man Vol 1 1', 'Shocterpus (Earth-8311)'])
+- What is Black Widow's real name?  (got: ['Black Widow (Natasha) (Earth-9997)', 'Natalia Romanova (Earth-86082)', 'Natalia Romanoff (Earth-TRN808)', 'Peter Parker (Earth-86082)', 'Natalia Romanova (Earth-TRN789)', 'Spider-Man (1994 animated series) Season 1 3'])
+- Who is Thor's adopted brother?  (got: ['Thor Odinson (Earth-22311)', 'Thor Odinson (Earth-TRN1454)', 'Thor Odinson (Earth-13178)', 'Thor Odinson (Earth-TRN1936)', 'Thor Odinson (Earth-23466)', 'Loki Laufeyson (Eleventh Ragnarok) (Earth-616)'])
+- Which team is Johnny Storm part of?  (got: ['Jonathan Storm (Earth-121698)', 'Jonathan Storm (Earth-51156)', 'Jonathan Storm (Earth-21798)', 'Jonathan Storm (Earth-13122)', 'Jonathan Storm (Earth-98630)', 'Jonathan Storm (Earth-9591)'])

@@ -1,0 +1,54 @@
+=== NAME -> PAGE ===
+thor -> Beta Ray Bill (Earth-616) (31 passages)
+winter soldier -> James Buchanan Barnes (Earth-616) (111 passages)
+merc with a mouth -> None (None passages)
+devourer of worlds -> Galan (Earth-616) (54 passages)
+hulk -> Bruce Banner (Earth-616) (203 passages)
+wolverine -> James Howlett (Earth-616) (334 passages)
+thanos -> Thanos (Earth-616) (74 passages)
+
+=== Thor Odinson (Earth-616): 205 passages, type=character, universe='Earth-616' ===
+Thor Odinson (Earth-616) · Facts
+Name: Thor Odinson
+Aliases: All-Father Thor, All-Father Odinson, All-Father of the Aesir, All-Father of Asgard, Arkin Torsen, Arthur, Asa-Thor, Beowulf, Blond Hair, "bork! borkborkbork!", Brood of Thunder, Brood Thor, Deconsecrator, Donald M. Blake, Donar (Old Dutch name), Father-of-Nothing, Gaea-Son, God in Black, God of the Deathstorm, God of the Firestorm, God of the Norsemen, God of Lightning and Thunder, God of Thunder, Golden Avenger, Hammer-Thrower, Herald of Thunder, Hloriddi, Hrodr's foeman, Jake Olson, Jormungand's Fear, King of Gods, King Thor, Lightning-Caller, Lightning-Giver, Longbeard's Son, Lord of the
+EditorialNames: Astonishing Thor, Immortal Thor, Mighty Thor, Thor: God of Thunder, Thor: Son of Asgard, Unworthy Thor
+Affiliation: Thor Corps (leader), Formerly:, Asgardians (leader), Ally of Beta Ray Bill, Avengers (founding member), Heral
+
+=== James Buchanan Barnes (Earth-616): 111 passages, type=character, universe='Earth-616' ===
+James Buchanan Barnes (Earth-616) · Facts
+Name: James Buchanan "Bucky" Barnes Jr.
+CurrentAlias: Winter Soldier
+Aliases: The Man on the Wall
+Nicknames: Buck, Buckaroo, Bucky Barnes, Canary, Cap, Captain Asshat, Jim Barnes, Sidekick, True Blue, W.S.
+EditorialNames: Bucky Barnes: The Winter Soldier
+Codenames: Bucky, Captain America, Revolution, New Revolution, Winter Dynamo
+Affiliation: War Avengers, Thunderbolts (Revolution), Formerly:, New Avengers (Winter Soldier) (leader), Outer Circle, Strikeforce, Thunderbolts, Invaders, Avengers, Captain America Corps, New Avengers, Kid Commandos, Liberty Legion, Young Allies (WWII), Sentinels of Liberty, Specialized Unit, Enhanced Soldiers, Komitet Gosudarstvennoy Bezopasnosti, Department X, Black Widow Ops Program, Legion of the Unliving (Grandmaster), Romulus' organization, Project Rebirth, United States Army, Hellhunters
+Relatives: "Gramma" Hubba
+
+=== Wade Wilson (Earth-616): 78 passages, type=character, universe='Earth-616' ===
+Wade Wilson (Earth-616) · Facts
+Name: Wade Winston Wilson
+CurrentAlias: Deadpool
+Aliases: Armando Khan, Buchanan Neket, Captain Deadpool, Captain Wilson, Chiyonosake ("the Wolf of the Rice Wine"), Corpus, Danny, Deadpanther, Denny, Dr. Jack Koffer, Evil Evil Man, Jack, Johnny Salvini, Leroy St. Germaine Dagnasty, Lopez, Mithras, Pantherpool, Pool Captain, Rhodes, Scourge, Steve Zahn, Takehiko Adachi, Thom Cruz, Wade T. Wilson, X-Cutioner
+Nicknames: Wade Wilson, Big Dee Pee, Chatterbox, Deady-pool, The Crimson Comedian, Dadpool, Dead Fist, Dedpoo, DP, Man Wonder, Merc with a Mouth, Ninja Spider-Man, Red, Regenerating Degenerate, Talkingman, Test-o-clees, Wildcard, Zenpool
+EditorialNames: Despicable Deadpool
+Affiliation: Avengers Unity Division, Deadpool, Inc., Deadpool & Daughters, LLC, Mercs for Money, Pooluminati (Multiverse), Formerly:, Weapon X-Men, X-Force (Intelligence Agency), X-Fo
+
+=== Galan (Earth-616): 54 passages, type=character, universe='Earth-616' ===
+Galan (Earth-616) · Facts
+Name: Galan
+CurrentAlias: Galactus
+Aliases: Galen, Ashta, Devourer of Worlds, Destroyer of Worlds, Great Destroyer,, Great Devourer, Monster of All Worlds,, Hunger That Does Not Cease,, God of Oblivion,, the Herald of Franklin Richards,, the World-Eater/the Planet-Killer, presumably Violet Devourer (to the Voldi), Lifebringer
+Nicknames: Bob's Big Boy, Buckethead, Hockey Stick Face
+EditorialNames: Galactus the Devourer
+Codenames: Destruction
+Affiliation: The Eternity Watch, the Heralds of Galactus, Formerly:, God Squad, agent of the Multiversal Eternity, overseer of the Ultimates, Herald of the Black Winter
+Relatives: Taaia (mother), The Sentience of the Sixth Cosmos (alleged creator of "Galactus"), Aala (wife, deceased), Unborn Taa-an child with Aala (deceased), Tyrant (creation/"son," deceased), The Antithesis (counterpart), Cosmic Beings (Eternity, Death, etc.
+
+=== Bruce Banner (Earth-616): 203 passages, type=character, universe='Earth-616' ===
+Bruce Banner (Earth-616) · Facts
+Name: Robert Bruce Banner
+CurrentAlias: Hulk
+Aliases: Annihilator, Anti-Hulk, Banner of the Apes, Big Man, Bob Danner, Bruce Bancroft, Bruce Barnes, Bruce Baxter, Bruce Bixby, Bruce Davidson, Bruce Franklin, Bruce Green, Bruce Jones, Bruce Roberts, Bruce Ross, Bruce Smith, Captain Universe, David Banner, David Bannon, David Bixby, Devil, Devil Hulk, Doc, Doc Green, Dr. Bob Banner, Eye of Anger, Eye of Rage, Fractured Son, Friday, Fulk, Gargoyle, Glenn Summers, Golem, Gray Goliath, Gray Hulk, Green Brute, Green-Genes, Green Golem, Green Goliath, Green Hulk, Greenie, Green King, Green One, Green Scar, Greenskin, Grulk, Haarg, Harkanon, He-Hulk
+EditorialNames: Banner Hulk, Immortal Hulk, Incredible Hulk, Indestructible Hulk, Rampaging Hulk, Savage Hulk, Starship Hulk, Ωmega Hulk
+Affiliation: Formerly:, United States Hulk Operations, Cosmic Avengers, Challeng

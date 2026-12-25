@@ -24,9 +24,20 @@ _model = SentenceTransformer(MODEL)
 _table = lancedb.connect(VECTOR_DB).open_table("chunks")
 
 
+# Unless asked otherwise: main universe only, and no individual comic issues
+MAIN_ONLY = "universe IN ('', 'Earth-616') AND page_type != 'comic'"
+OTHER_WANTED = re.compile(
+    r"earth-|ultimate|mcu|cinematic|movie|film|animated|game|issue|vol\b|comic",
+    re.IGNORECASE)
+
+
 def _filters(page_type, universe):
     wanted = {"page_type": page_type, "universe": universe}
     return {k: v for k, v in wanted.items() if v}
+
+
+def main_only(question, page_type, universe):
+    return not (page_type or universe or OTHER_WANTED.search(question))
 
 
 def vector_search(question, page_type=None, universe=None):
@@ -36,6 +47,8 @@ def vector_search(question, page_type=None, universe=None):
     query = _table.search(vector.tolist()).limit(CANDIDATES)
     conditions = [f"{k} = '{v.replace(chr(39), chr(39) * 2)}'"
                   for k, v in _filters(page_type, universe).items()]
+    if main_only(question, page_type, universe):
+        conditions.append(MAIN_ONLY)
     if conditions:
         query = query.where(" AND ".join(conditions), prefilter=True)
     return [row["chunk_id"] for row in query.to_list()]
@@ -52,9 +65,20 @@ def keyword_search(question, page_type=None, universe=None):
     for key, value in _filters(page_type, universe).items():
         sql += f" AND {key} = ?"
         values.append(value)
+    if main_only(question, page_type, universe):
+        sql += " AND " + MAIN_ONLY
     sql += " ORDER BY rank LIMIT ?"
     with sqlite3.connect(KEYWORD_DB) as db:
         return [row[0] for row in db.execute(sql, values + [CANDIDATES])]
+
+
+def search_page(question, page_id, top):
+    """The passages of one page that best match the question."""
+    vector = _model.encode(QUESTION_PREFIX + question,
+                           normalize_embeddings=True)
+    return (_table.search(vector.tolist())
+            .where(f"page_id = {int(page_id)}", prefilter=True)
+            .limit(top).to_list())
 
 
 def merge(*rankings):

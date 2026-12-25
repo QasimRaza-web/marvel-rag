@@ -11,8 +11,8 @@ from sentence_transformers import SentenceTransformer
 from tqdm import tqdm
 
 CHUNKS = "data/processed/chunks.jsonl"
-VECTOR_DB = "data/lancedb"
-KEYWORD_DB = "data/keyword.db"
+VECTOR_DB = "data/lancedb_full"
+KEYWORD_DB = "data/keyword_full.db"
 MODEL = "BAAI/bge-small-en-v1.5"
 GROUP = 640          # passages handled between progress updates
 BATCH = 64           # passages the model reads at once
